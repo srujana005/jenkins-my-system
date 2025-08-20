@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="com.ExpandTesting.tests.LoginTest">
+        <methods>
+          <include name="loginwithInValidCred"/>
+          <include name="loginwithValidCred"/>
+          <include name="login" invocation-numbers="0 1 2 3 4"/>
+          <include name="setup1"/>
+        </methods>
+      </class> <!-- com.ExpandTesting.tests.LoginTest -->
+      <class name="com.ExpandTesting.tests.WebinputsTest">
+        <methods>
+          <include name="setup"/>
+          <include name="verifyDisplayText"/>
+        </methods>
+      </class> <!-- com.ExpandTesting.tests.WebinputsTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
