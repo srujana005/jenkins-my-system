@@ -45,6 +45,7 @@ public class LoginTest extends Setup {
 		lp.clickLoginbtn();
 		String act = lp.getLoginText();
 		assertEquals(act, "You logged into a secure area!");
+		System.out.println("hi");
 	}
 	@Test(priority = 3,dataProvider ="logindata" ,dataProviderClass=Logindata.class )
 	public void login(String username,String password) throws InterruptedException {
